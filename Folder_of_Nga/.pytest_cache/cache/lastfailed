@@ -1,0 +1,6 @@
+{
+  "test_login.py::test_chuyen_sang_trang_dang_ky": true,
+  "test_home.py::test_HOM02_hien_thi_danh_sach_phim": true,
+  "test_home.py::test_HOM03_hien_thi_poster_phim": true,
+  "test_home.py::test_HOM06_truy_cap_lich_chieu": true
+}

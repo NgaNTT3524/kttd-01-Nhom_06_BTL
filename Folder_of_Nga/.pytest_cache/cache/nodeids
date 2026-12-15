@@ -1,0 +1,23 @@
+[
+  "test_access.py::test_access",
+  "test_access.py::test_access_web",
+  "test_dangky.py::test_full_register",
+  "test_home.py::test_HOM01_truy_cap_trang_chu",
+  "test_home.py::test_HOM02_hien_thi_danh_sach_phim",
+  "test_home.py::test_HOM03_hien_thi_poster_phim",
+  "test_home.py::test_HOM04_hien_thi_ten_phim",
+  "test_home.py::test_HOM05_truy_cap_chi_tiet_phim",
+  "test_home.py::test_HOM06_truy_cap_lich_chieu",
+  "test_home.py::test_HOM07_dieu_huong_trang_chu",
+  "test_home.py::test_HOM08_dieu_huong_bang_dieu_khien",
+  "test_home.py::test_HOM09_dieu_huong_ve_cua_toi",
+  "test_home.py::test_HOM10_hien_thi_nut_dang_nhap_khi_guest",
+  "test_home.py::test_HOM11_hien_thi_nut_dang_xuat_khi_authenticated",
+  "test_home.py::test_HOM12_dieu_huong_ve_trang_chu",
+  "test_home.py::test_HOM13_tai_lai_trang_chu",
+  "test_home.py::test_home_tong_hop",
+  "test_login.py::test_chuyen_sang_trang_dang_ky",
+  "test_login.py::test_full_login",
+  "test_mana_movie.py::test_module_quan_ly_phim",
+  "test_schedule.py::test_module_lich_chieu"
+]
